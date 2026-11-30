@@ -49,7 +49,7 @@ export default function Footer() {
 
       <div className="footer__row mono">
         <span>© {new Date().getFullYear()} {site.name}</span>
-        <span>Selective Development LLC</span>
+        <span className="footer__demo">Demo build · not the complete web app</span>
         <button type="button" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}>
           Back to top ↑
         </button>

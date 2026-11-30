@@ -77,6 +77,9 @@ export default function Hero() {
             See the work
           </a>
         </motion.div>
+        <motion.p className="demo-note mono hero__demo" {...fade(1.15)}>
+          <b>Demo</b> Concept preview, not the finished website
+        </motion.p>
       </motion.div>
 
       {/* architect's title block */}

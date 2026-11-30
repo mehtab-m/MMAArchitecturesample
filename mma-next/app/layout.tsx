@@ -3,6 +3,7 @@ import { Archivo, Inter_Tight, JetBrains_Mono } from 'next/font/google';
 import type { ReactNode } from 'react';
 import Providers from '@/components/Providers';
 import Nav from '@/components/Nav';
+import DemoBar from '@/components/DemoBar';
 import Footer from '@/components/Footer';
 import { media, site } from '@/lib/content';
 import './globals.css';
@@ -58,6 +59,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
         <a href="#main" className="skip">Skip to content</a>
         <Providers>
+          <DemoBar />
           <Nav />
           <main id="main">{children}</main>
           <Footer />

@@ -262,6 +262,9 @@ export default function Home() {
             </Reveal>
           </div>
           <Reveal delay={0.2}>
+            <p className="demo-note mono contact__demo">
+              <b>Demo</b> This form is a preview. Messages are not sent to MMA yet.
+            </p>
             <ContactForm />
           </Reveal>
         </div>

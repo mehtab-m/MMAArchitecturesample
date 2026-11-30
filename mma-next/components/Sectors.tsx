@@ -29,6 +29,7 @@ function Card({ s, i, total, progress }: { s: Sector; i: number; total: number; 
 
   // Cards underneath shrink and dim slightly as the next one slides over them.
   const start = i / total;
+  const top = `calc(var(--demo-h) + var(--nav-h) + ${i * 26}px)`;
   const scale = useTransform(progress, [start, 1], [1, 1 - (total - i - 1) * 0.045]);
   const dim = useTransform(progress, [start, 1], [0, (total - i - 1) * 0.06]);
   const imgScale = useTransform(own, [0, 1], [1.25, 1]);
@@ -37,7 +38,7 @@ function Card({ s, i, total, progress }: { s: Sector; i: number; total: number; 
     <motion.article
         ref={cardRef}
         className="scard"
-        style={reduce ? { top: `calc(var(--nav-h) + ${i * 26}px)` } : { scale, top: `calc(var(--nav-h) + ${i * 26}px)` }}
+        style={reduce ? { top } : { scale, top }}
       >
         <div className="scard__media">
           <motion.div className="scard__img" style={reduce ? undefined : { scale: imgScale }}>

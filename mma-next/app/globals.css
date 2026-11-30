@@ -29,6 +29,7 @@
   /* layout */
   --gutter: clamp(20px, 4.5vw, 72px);
   --nav-h: 84px;
+  --demo-h: 34px;
   --radius: 2px;
 
   /* motion (CSS-side; JS uses lib/motion.ts) */
@@ -205,8 +206,27 @@ ol, ul { list-style: none; }
 /* =========================================================
    NAV
    ========================================================= */
+.demo-bar {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 120;
+  height: var(--demo-h);
+  display: flex; align-items: center; justify-content: center; gap: 12px;
+  padding: 0 var(--gutter);
+  background: var(--maroon); color: var(--white);
+  font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; white-space: nowrap; overflow: hidden;
+}
+.demo-bar__tag { background: var(--white); color: var(--maroon); padding: 3px 8px; font-weight: 600; letter-spacing: 0.14em; }
+.demo-bar__short { display: none; }
+.demo-note {
+  display: inline-flex; align-items: center; gap: 10px;
+  border: 1px dashed currentColor; padding: 8px 12px; font-size: 11px; opacity: 0.85;
+}
+.hero__demo { margin-top: 28px; }
+.contact__demo { margin-bottom: 14px; color: var(--white); }
+.footer__demo { color: var(--maroon-bright); }
+.demo-note b { background: var(--maroon-bright); color: var(--white); padding: 2px 7px; font-weight: 600; }
+
 .nav {
-  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  position: fixed; top: var(--demo-h); left: 0; right: 0; z-index: 100;
   height: var(--nav-h);
   padding: 0 var(--gutter);
   display: flex; align-items: center; justify-content: space-between; gap: 24px;
@@ -252,7 +272,7 @@ ol, ul { list-style: none; }
 .menu {
   position: fixed; inset: 0; z-index: 99;
   background: var(--ink); color: var(--white);
-  padding: calc(var(--nav-h) + 30px) var(--gutter) 40px;
+  padding: calc(var(--demo-h) + var(--nav-h) + 30px) var(--gutter) 40px;
   display: flex; flex-direction: column; justify-content: space-between;
 }
 .menu nav { display: flex; flex-direction: column; }
@@ -271,7 +291,7 @@ ol, ul { list-style: none; }
 .hero {
   position: relative;
   min-height: 100svh;
-  padding: calc(var(--nav-h) + 60px) var(--gutter) 140px;
+  padding: calc(var(--demo-h) + var(--nav-h) + 60px) var(--gutter) 140px;
   display: flex; align-items: center;
   overflow: hidden;
   background: var(--ink);
@@ -478,7 +498,7 @@ html.has-cad input, html.has-cad textarea, html.has-cad select { cursor: text; }
 .scard__tags { display: flex; flex-wrap: wrap; gap: 8px; }
 .scard__tags li { border: 1px solid var(--line); padding: 6px 12px; font-size: 11px; color: var(--text-soft); background: var(--paper); }
 .scroll-progress {
-  position: fixed; top: 0; left: 0; right: 0; height: 3px; z-index: 300;
+  position: fixed; top: var(--demo-h); left: 0; right: 0; height: 3px; z-index: 300;
   background: var(--maroon-bright); transform-origin: 0 50%; pointer-events: none;
 }
 .scard__dim { position: absolute; inset: 0; background: var(--ink); pointer-events: none; z-index: 2; opacity: 0; }
@@ -1057,6 +1077,8 @@ html.has-cad input, html.has-cad textarea, html.has-cad select { cursor: text; }
   .shot, .shot--tall, .shot--wide { height: 46vh; }
   .pgallery { grid-template-columns: 1fr; }
   .scard__text { font-size: 15px; }
+  .demo-bar__full { display: none; }
+  .demo-bar__short { display: inline; }
   .titleblock dl { grid-template-columns: repeat(2, 1fr); }
   .titleblock dl div:nth-child(3n) { border-right: 1px solid rgba(255, 253, 249, 0.25); }
   .titleblock dl div:nth-child(2n) { border-right: 0; }
