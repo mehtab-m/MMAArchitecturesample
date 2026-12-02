@@ -41,7 +41,7 @@ export default function Footer() {
         aria-hidden="true"
         initial={{ backgroundSize: '0% 100%' }}
         whileInView={{ backgroundSize: '100% 100%' }}
-        viewport={{ once: true, amount: 0.5 }}
+        viewport={{ once: true, amount: 0.3 }}
         transition={{ duration: 1.6, ease: EASE_IN_OUT }}
       >
         MMA

@@ -23,16 +23,15 @@ export default function MilestoneBand() {
         <div className="band__head">
           <p className="eyebrow mono">A-102 — Experience</p>
           <p className="band__big">
-            <strong><Counter to={40} suffix="+" /></strong>
+            <strong><Counter to={25} suffix="+" /></strong>
             <span>
-              years of combined
+              years drawing
               <br />
-              experience
+              buildings
             </span>
           </p>
           <p className="band__note">
-            From a co-op student at Mississippi State to the owner of his own practice: a career spent at the
-            drawing table, on the job site and with the people who build.
+            From a co-op student at Mississippi State to the owner of his own practice.
           </p>
         </div>
 

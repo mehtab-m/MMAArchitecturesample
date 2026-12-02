@@ -80,7 +80,7 @@ export const milestones = [
 export const stats = [
   { value: 15, suffix: '+', label: 'Years as a licensed architect' },
   { value: 3, suffix: '', label: 'State licenses: AL, GA, MS' },
-  { value: 40, suffix: '+', label: 'Years of combined experience' },
+  { value: 25, suffix: '+', label: 'Years of experience' },
   { value: 45, suffix: 'k', label: 'Sq ft: B&A facility, Madison' },
 ];
 
@@ -90,24 +90,32 @@ export const services = [
     title: 'Architecture',
     body: 'Commercial, institutional, retail and residential building design, drawn and coordinated by a licensed architect in AL, GA and MS.',
     icon: 'M8 56 V24 L32 8 L56 24 V56 Z M24 56 V38 H40 V56',
+    deliverables: ['Schematic design', 'Construction documents', 'Code review'],
+    image: media.drafting,
   },
   {
     no: '02',
     title: '3D Design',
     body: 'Models and renderings that show you the space before it is built, so decisions get made early, while they are still cheap to change.',
     icon: 'M32 6 L56 19 V45 L32 58 L8 45 V19 Z M8 19 L32 32 L56 19 M32 32 V58',
+    deliverables: ['3D models', 'Renderings', 'Design options'],
+    image: media.hero,
   },
   {
     no: '03',
     title: 'Project Management',
     body: "Coordination with owners, consultants and contractors through construction, informed by years of estimating and field work on the builder's side.",
     icon: 'M10 14 H54 V54 H10 Z M10 26 H54 M22 8 V20 M42 8 V20 M18 38 L26 46 L44 32',
+    deliverables: ['Bidding support', 'Contractor coordination', 'Construction administration'],
+    image: media.blueprint,
   },
   {
     no: '04',
     title: 'Strategic Planning',
     body: 'Programming, site and master planning that set the project up right, from campus-scale plans to a single storefront.',
     icon: 'M8 8 H56 V56 H8 Z M8 30 H34 V56 M34 30 V8 M34 42 H56',
+    deliverables: ['Programming', 'Site planning', 'Master planning'],
+    image: media.plan,
   },
 ];
 

@@ -12,7 +12,8 @@ import Sectors from '@/components/Sectors';
 import Timeline from '@/components/Timeline';
 import Badge from '@/components/Badge';
 import ContactForm from '@/components/ContactForm';
-import { credentials, media, projects, services, site, stats } from '@/lib/content';
+import ServicesBoard from '@/components/ServicesBoard';
+import { credentials, media, projects, site, stats } from '@/lib/content';
 
 export default function Home() {
   return (
@@ -108,9 +109,7 @@ export default function Home() {
                     {p.year ? ` · ${p.year}` : ''}
                   </p>
                   <h3>{p.title}</h3>
-                  {p.body.map((b) => (
-                    <p key={b}>{b}</p>
-                  ))}
+                  <p>{p.body[0]}</p>
                   <dl className="project-card__specs mono">
                     {p.specs.map((s) => (
                       <div key={s.label}>
@@ -131,25 +130,24 @@ export default function Home() {
         <div className="services__bg" aria-hidden="true">
           <Image src={media.facade.src} alt="" fill sizes="100vw" />
         </div>
-        <div className="section__head">
-          <Reveal><p className="eyebrow mono">A-401 — Services</p></Reveal>
-          <SplitText className="h2" text="From the first sketch *to the last punch list*." />
+        <div className="services__top">
+          <div>
+            <Reveal><p className="eyebrow mono">A-401 — Services</p></Reveal>
+            <SplitText className="h2" text="From the first sketch *to the last punch list*." />
+          </div>
+          <Reveal delay={0.15}>
+            <p className="services__lede">
+              Four services under one licensed architect, so the person who draws your building is the one who
+              answers the contractor&apos;s call.
+            </p>
+          </Reveal>
         </div>
 
-        <div className="services__grid">
-          {services.map((s, i) => (
-            <Reveal key={s.title} delay={i * 0.1} className="service">
-              <span className="service__no mono">{s.no}</span>
-              <svg className="service__icon" viewBox="0 0 64 64" aria-hidden="true">
-                <path d={s.icon} />
-              </svg>
-              <h3>{s.title}</h3>
-              <p>{s.body}</p>
-            </Reveal>
-          ))}
-        </div>
+        <Reveal delay={0.1}>
+          <ServicesBoard />
+        </Reveal>
 
-        <Reveal className="selective">
+        <Reveal delay={0.1} className="selective">
           <p className="mono">Also from Mitchel Marshall</p>
           <h3>Selective Development LLC</h3>
           <p>

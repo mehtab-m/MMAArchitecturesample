@@ -13,7 +13,7 @@ const titleBlock = [
   { k: 'Project', v: 'Your next building' },
   { k: 'Architect', v: 'Mitchel Marshall, AIA' },
   { k: 'Licensed', v: 'AL · GA · MS' },
-  { k: 'Experience', v: '40+ years' },
+  { k: 'Experience', v: '25+ years' },
   { k: 'Scale', v: '1/8" = 1\'-0"' },
   { k: 'Sheet', v: 'A-001' },
 ];
@@ -63,8 +63,8 @@ export default function Hero() {
         </motion.p>
         <SplitText as="h1" className="hero__title" text="Bringing *vision* to each project." play={loaded} delay={0.3} stagger={0.09} />
         <motion.p className="hero__lede" {...fade(0.85)}>
-          A licensed architecture practice in Alabama, Georgia and Mississippi. More than 40 years of
-          combined experience, from collegiate housing and athletics to commercial and retail, carried through
+          A licensed architecture practice in Alabama, Georgia and Mississippi. More than 25 years of
+          experience, from collegiate housing and athletics to commercial and retail, carried through
           every stage from programming to the day the doors open.
         </motion.p>
         <motion.div className="hero__ctas" {...fade(1)}>
